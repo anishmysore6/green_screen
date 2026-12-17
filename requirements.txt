@@ -1,0 +1,10 @@
+# A Green Screen Without a Green Screen - "Every Pixel Decides"
+#
+# Install with:  pip install -r requirements.txt
+#
+# NOTE: do NOT also install opencv-python. mediapipe already installs its own
+# OpenCV and NumPy, and having two OpenCV packages can break "import cv2".
+# tkinter is part of Python's standard library, so it is not listed here.
+
+mediapipe>=0.10.9
+pillow>=9.0
